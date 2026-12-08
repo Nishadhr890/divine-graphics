@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="80" x2="1050" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F7F5"/>
+      <stop offset="1" stop-color="#DDE8E4"/>
+    </linearGradient>
+    <filter id="shadow" x="85" y="115" width="1060" height="730" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="20"/>
+      <feOffset dy="16"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".18"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="34" fill="url(#background)"/>
+  <circle cx="1050" cy="145" r="118" fill="#0F766E" fill-opacity=".08"/>
+  <circle cx="148" cy="760" r="170" fill="#D6A75C" fill-opacity=".12"/>
+  <g filter="url(#shadow)">
+    <g transform="rotate(7 796 298)">
+      <rect x="520" y="128" width="560" height="340" rx="18" fill="#124B53"/>
+      <path d="M520 383c174-119 358-119 560-231v316H520v-85Z" fill="#0F766E"/>
+      <path d="M520 419c190-112 366-131 560-175v224H520v-49Z" fill="#D6A75C"/>
+      <rect x="581" y="208" width="52" height="52" rx="15" fill="#E8F4EE"/>
+      <path d="M594 234c0-9 12-9 12 0 0-9 12-9 12 0 0 9-12 17-12 17s-12-8-12-17Z" fill="#0F766E"/>
+      <text x="654" y="222" fill="#FFF" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2">HARBOR ADVISORY</text>
+      <text x="654" y="250" fill="#DAEAE6" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">STRATEGY · FINANCE · GROWTH</text>
+    </g>
+    <g transform="rotate(-4 475 597)">
+      <rect x="138" y="418" width="700" height="360" rx="18" fill="#FFF"/>
+      <path d="M138 418h700v16H138z" fill="#D6A75C"/>
+      <rect x="138" y="434" width="180" height="344" fill="#124B53"/>
+      <path d="M203 563h70M238 528v70" stroke="#D6A75C" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="238" cy="563" r="49" stroke="#E8F4EE" stroke-opacity=".65" stroke-width="2"/>
+      <text x="360" y="526" fill="#164C53" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="1.5">HARBOR ADVISORY</text>
+      <text x="360" y="558" fill="#71817C" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">BUSINESS CONSULTING</text>
+      <path d="M360 601h410" stroke="#DDE8E4" stroke-width="2"/>
+      <circle cx="370" cy="644" r="5" fill="#0F766E"/>
+      <text x="387" y="649" fill="#50615C" font-family="Arial, sans-serif" font-size="14">Strategy for what comes next</text>
+      <circle cx="370" cy="686" r="5" fill="#D6A75C"/>
+      <text x="387" y="691" fill="#50615C" font-family="Arial, sans-serif" font-size="14">People · Purpose · Progress</text>
+    </g>
+  </g>
+</svg>

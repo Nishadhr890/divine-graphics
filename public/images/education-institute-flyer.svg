@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="235" y1="75" x2="955" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F1F4F5"/>
+    </linearGradient>
+    <filter id="shadow" x="180" y="40" width="840" height="830" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".16"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="34" fill="#E8EEF0"/>
+  <circle cx="1035" cy="118" r="116" fill="#F97316" fill-opacity=".12"/>
+  <circle cx="152" cy="800" r="138" fill="#0F766E" fill-opacity=".10"/>
+  <g filter="url(#shadow)">
+    <rect x="250" y="74" width="700" height="752" rx="28" fill="url(#paper)"/>
+    <path d="M250 102c0-15 13-28 28-28h644c15 0 28 13 28 28v152H250V102Z" fill="#193D52"/>
+    <circle cx="310" cy="143" r="29" fill="#F97316"/>
+    <path d="M294 151h32M298 140h24M304 129h12" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+    <text x="357" y="137" fill="#FFF" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="1.5">NORTHSTAR ACADEMY</text>
+    <text x="357" y="164" fill="#C5D7DF" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">A PLACE TO DISCOVER YOUR POTENTIAL</text>
+    <rect x="698" y="188" width="204" height="38" rx="19" fill="#F97316"/>
+    <text x="729" y="212" fill="#FFF" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">ADMISSIONS OPEN</text>
+    <text x="300" y="317" fill="#193D52" font-family="Arial, sans-serif" font-size="44" font-weight="700">LEARN. GROW.</text>
+    <text x="300" y="370" fill="#0F766E" font-family="Arial, sans-serif" font-size="44" font-weight="700">LEAD.</text>
+    <text x="300" y="410" fill="#62727A" font-family="Arial, sans-serif" font-size="18">A bright beginning starts with a curious mind.</text>
+    <rect x="300" y="452" width="600" height="166" rx="20" fill="#E5F0EC"/>
+    <circle cx="600" cy="525" r="58" fill="#F97316" fill-opacity=".18"/>
+    <path d="M485 559c27-33 53-38 78-14 18 17 42 17 70-2 27-18 50-16 82 10v65H485v-59Z" fill="#0F766E" fill-opacity=".9"/>
+    <path d="M521 537h67c7 0 12 5 12 12v41h-79v-53Z" fill="#FFF"/>
+    <path d="M600 549h79c7 0 12 5 12 12v29h-91v-41Z" fill="#F7C85C"/>
+    <path d="M598 550v40" stroke="#193D52" stroke-width="3"/>
+    <path d="M535 551h38M614 563h48M614 574h38" stroke="#193D52" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+    <rect x="300" y="650" width="600" height="2" fill="#DDE4E6"/>
+    <text x="300" y="692" fill="#193D52" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing=".8">EARLY YEARS  ·  PRIMARY  ·  MIDDLE SCHOOL</text>
+    <text x="300" y="733" fill="#718087" font-family="Arial, sans-serif" font-size="14">Explore a welcoming community built for curious learners.</text>
+    <rect x="300" y="761" width="176" height="38" rx="19" fill="#193D52"/>
+    <text x="333" y="785" fill="#FFF" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing=".8">VISIT OUR CAMPUS</text>
+  </g>
+</svg>

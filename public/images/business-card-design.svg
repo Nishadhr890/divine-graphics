@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="70" x2="1050" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F7F6"/>
+      <stop offset="1" stop-color="#E8EAEC"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="270" y1="300" x2="650" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+    <filter id="shadow" x="100" y="130" width="1000" height="570" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="background"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="alpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="20"/>
+      <feComposite in2="alpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.1 0 0 0 0 0.13 0 0 0 0 0.17 0 0 0 0.2 0"/>
+      <feBlend in2="background" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="34" fill="url(#background)"/>
+  <circle cx="1055" cy="106" r="118" fill="#F97316" fill-opacity=".08"/>
+  <circle cx="130" cy="612" r="150" fill="#24313B" fill-opacity=".035"/>
+  <g filter="url(#shadow)">
+    <g transform="rotate(7 745 278)">
+      <rect x="484" y="108" width="540" height="340" rx="16" fill="#222B33"/>
+      <path d="M484 356c157-65 287-174 540-227v319H484V356Z" fill="#F97316"/>
+      <path d="M484 390c170-66 361-166 540-184v242H484v-58Z" fill="#EA580C" fill-opacity=".78"/>
+      <circle cx="557" cy="188" r="27" stroke="#FFF7ED" stroke-width="5"/>
+      <path d="m546 188 8 8 15-17" stroke="#FFF7ED" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="603" y="185" fill="#FFF7ED" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2">DIVINE GRAPHICS</text>
+      <text x="603" y="211" fill="#FDE7D5" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">PRINT · BRAND · MEDIA</text>
+    </g>
+    <g transform="rotate(-6 477 438)">
+      <rect x="172" y="270" width="650" height="360" rx="16" fill="#FFF"/>
+      <path d="M172 270h650v69H172z" fill="#24313B"/>
+      <rect x="172" y="339" width="650" height="8" fill="#F97316"/>
+      <circle cx="274" cy="445" r="54" fill="#FFF3E8"/>
+      <path d="M246 445h56M274 417v56" stroke="#F97316" stroke-width="7" stroke-linecap="round"/>
+      <text x="354" y="435" fill="#202830" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="1.5">DIVINE GRAPHICS</text>
+      <text x="354" y="468" fill="#68717A" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">IDEAS MADE TANGIBLE</text>
+      <path d="M223 528h545" stroke="#E8EAEC" stroke-width="2"/>
+      <text x="223" y="569" fill="#4B5560" font-family="Arial, sans-serif" font-size="15" letter-spacing="1.4">DESIGN  /  PRINT  /  DIGITAL</text>
+      <circle cx="758" cy="568" r="7" fill="#F97316"/>
+    </g>
+  </g>
+</svg>
