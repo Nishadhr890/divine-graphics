@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Menu, X, Printer, MessageCircle } from 'lucide-react'
+import { Menu, X, MessageCircle } from 'lucide-react'
 import { getWhatsAppUrl } from '../whatsapp.js'
 
 const navLinks = [
@@ -40,13 +40,7 @@ export default function Navbar() {
             onClick={(e) => { e.preventDefault(); handleNavClick('#home') }}
             className="flex items-center gap-2 group"
           >
-            <div className="w-9 h-9 bg-[#f97316] rounded-lg flex items-center justify-center group-hover:bg-[#ea580c] transition-colors">
-              <Printer size={20} className="text-white" />
-            </div>
-            <div className="leading-tight">
-              <span className="block text-white font-bold text-base lg:text-lg tracking-tight">Divine</span>
-              <span className="block text-[#f97316] font-semibold text-xs tracking-widest uppercase">Graphics</span>
-            </div>
+            <img src="/images/company_logo.jpeg" alt="Divine Graphics" className="h-12 w-[72px] object-contain" />
           </a>
 
           {/* Desktop Nav */}

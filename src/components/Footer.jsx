@@ -1,4 +1,4 @@
-import { Printer, MapPin, Phone, Mail, MessageCircle } from 'lucide-react'
+import { MapPin, Phone, Mail, MessageCircle } from 'lucide-react'
 import { getWhatsAppUrl } from '../whatsapp.js'
 
 const quickLinks = [
@@ -16,6 +16,7 @@ const serviceLinks = [
   'Logo & Brand Identity',
   'Digital & Offset Printing',
   'Social Media Advertising',
+  'Web Development & Technology',
 ]
 
 const socials = [
@@ -50,7 +51,7 @@ const socials = [
   // },
   {
     label: 'LinkedIn',
-    href: '#',
+    href: 'https://www.linkedin.com/company/divine-graphics1/',
     svg: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
         <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
@@ -101,13 +102,7 @@ export default function Footer() {
           {/* Brand column */}
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 bg-[#f97316] rounded-lg flex items-center justify-center">
-                <Printer size={20} className="text-white" />
-              </div>
-              <div className="leading-tight">
-                <span className="block text-white font-bold text-base">Divine</span>
-                <span className="block text-[#f97316] font-semibold text-xs tracking-widest uppercase">Graphics</span>
-              </div>
+              <img src="/images/company_logo.jpeg" alt="Divine Graphics" className="h-16 w-24 object-contain" />
             </div>
             <p className="text-gray-500 text-sm leading-relaxed mb-5">
               A Gujarat-based full-service printing and advertising agency delivering premium print, branding, and creative media solutions since 2016.
@@ -119,6 +114,8 @@ export default function Footer() {
                   key={s.label}
                   href={s.href}
                   aria-label={s.label}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-9 h-9 bg-white/5 hover:bg-[#f97316] rounded-lg flex items-center justify-center transition-all duration-200 group text-gray-400 hover:text-white"
                 >
                   {s.svg}
@@ -179,7 +176,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-[#f97316] shrink-0" />
-                <span className="text-gray-500 text-sm">divinegraphics@gmail.com</span>
+                <span className="text-gray-500 text-sm">divinegraphics.h@gmail.com</span>
               </li>
             </ul>
 

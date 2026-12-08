@@ -9,6 +9,7 @@ import {
   PenTool,
   Package,
   MessageCircle,
+  Code2,
 } from 'lucide-react'
 import { getWhatsAppUrl } from '../whatsapp.js'
 
@@ -75,6 +76,13 @@ const services = [
     desc: 'Custom packaging and label artwork that presents products clearly and supports a consistent shelf presence.',
     color: 'bg-red-50 text-red-600',
     img: '/images/packaging.jpg',
+  },
+  {
+    icon: Code2,
+    title: 'Web Development & Technology',
+    desc: 'Custom website design and development, frontend development with React.js, HTML, CSS, and JavaScript, backend development and API integration, and full-stack web application development.',
+    color: 'bg-sky-50 text-sky-600',
+    img: '/images/graphic-design.jpg',
   },
 ]
 

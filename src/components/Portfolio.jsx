@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const categories = ['All', 'Business Cards', 'Brochures', 'Banners', 'Branding', 'Advertising', 'Printing']
+const categories = ['All', 'Business Cards', 'Brochures', 'Banners', 'Branding', 'Advertising', 'Printing', 'Web Development']
 
 const projects = [
   {
@@ -86,6 +86,13 @@ const projects = [
     category: 'Brochures',
     img: '/images/education-institute-flyer.svg',
     tag: 'Education',
+  },
+  {
+    id: 13,
+    title: 'Full-Stack Web Application Development',
+    category: 'Web Development',
+    img: '/images/graphic-design.jpg',
+    tag: 'React.js & API Integration',
   },
 ]
 
