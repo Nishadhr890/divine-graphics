@@ -176,7 +176,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-[#f97316] shrink-0" />
-                <span className="text-gray-500 text-sm">divinegraphics.h@gmail.com</span>
+                <span className="text-gray-500 text-sm">divinegraphics12@gmail.com</span>
               </li>
             </ul>
 

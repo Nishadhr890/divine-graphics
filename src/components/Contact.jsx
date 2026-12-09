@@ -38,7 +38,7 @@ export default function Contact() {
               {
                 icon: Mail,
                 label: 'Email Us',
-                lines: ['divinegraphics.h@gmail.com'],
+                lines: ['divinegraphics12@gmail.com'],
               },
             ].map((info) => {
               const Icon = info.icon
